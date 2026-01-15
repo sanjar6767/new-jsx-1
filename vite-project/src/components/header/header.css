@@ -1,0 +1,21 @@
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.atext{
+    text-decoration: none;
+    color: black;
+    transition: 0.5s;
+}
+.atext:hover{
+    color: #FA4A0C;
+}
+.atexts{
+    display: flex;
+    gap: 104px;
+    margin-top: 40px;
+}
+.headerdiv{
+    display: flex;
+    justify-content: space-between;
+}

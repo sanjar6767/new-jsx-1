@@ -1,0 +1,86 @@
+.footimg{
+    height: 619px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./bigfoot.jpg);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.why{
+    font-size: 58px;
+    width: 937px;
+    text-align: center;
+}
+.btn1{
+    width: 236px;
+    height: 68px;
+    border-radius: 35px;
+    background-color: #FA4A0C;
+    border: none;
+    color: white;
+}
+.btn2{
+    width: 236px;
+    height: 68px;
+    border-radius: 35px;
+    color: white;
+    background: none;
+    border: 1px solid white;
+}
+.phone{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.phoneimg{
+    position: relative;
+    bottom: 220px;
+}
+.polasa{
+    width: 884px;
+    height: 2px;
+    background-color: #E4E4E4;
+}
+.p{
+    color: #737373;
+    font-size: 24px;
+}
+.or{
+    color: #FA4A0C;
+}
+.h{
+    font-size: 40px;
+}
+.textdiv{
+    width: 568px;
+    height: 280px;
+}
+.phonediv{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.lastdiv{
+    height: 619px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;  
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./image.png);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
